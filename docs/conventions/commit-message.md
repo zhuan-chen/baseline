@@ -22,8 +22,8 @@ imperative verb unless a proper noun, path, or API name requires capitalization.
 Write a body when the subject alone does not provide enough context about the
 change. Separate it from the subject with a blank line.
 
-Body lines wrap at 72 columns. Pack words up to that limit, and break to the
-next line only when the next word would overflow.
+Body lines wrap at 72 columns. Use the greedy wrapping rule in
+[`line-length.md`](line-length.md#prose).
 
 The diff already shows every file, line, and expression. The body earns its
 space by carrying context the diff cannot:
